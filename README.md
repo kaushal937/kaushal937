@@ -6,6 +6,7 @@
 
 <h2>Stack</h2>
 
+<span>&nbsp;&nbsp;• GO</span><br>
 <span>&nbsp;&nbsp;• Node JS</span><br>
 <span>&nbsp;&nbsp;• Linux and ops</span><br>
 <span>&nbsp;&nbsp;• Networking / Systems Softwares</span>
